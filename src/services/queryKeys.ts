@@ -1,0 +1,15 @@
+export const portalQueryKeys = {
+  dataset: ['portal-dataset'] as const,
+  student: ['student-profile'] as const,
+  students: ['students'] as const,
+  subjects: ['subjects'] as const,
+  grades: ['grades'] as const,
+  schedule: ['schedule'] as const,
+  assignments: ['assignments'] as const,
+  attendance: ['attendance'] as const,
+  messages: ['messages'] as const,
+  files: ['files'] as const,
+  exams: ['exams'] as const,
+  announcements: ['announcements'] as const,
+  news: ['news'] as const,
+}
